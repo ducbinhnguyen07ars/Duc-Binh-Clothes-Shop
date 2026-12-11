@@ -1,0 +1,7 @@
+# Copy this file to payos.properties and fill in your PayOS Payment Channel keys
+payos.clientId=YOUR_PAYOS_CLIENT_ID
+payos.apiKey=YOUR_PAYOS_API_KEY
+payos.checksumKey=YOUR_PAYOS_CHECKSUM_KEY
+
+# Optional override for PayOS returnUrl / cancelUrl (leave blank to auto-detect from request)
+payos.baseUrl=http://localhost:8080/Duc_Binh_Shop

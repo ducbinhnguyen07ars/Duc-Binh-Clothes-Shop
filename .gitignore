@@ -1,0 +1,8 @@
+build/
+dist/
+nbproject/private/
+src/java/payos.properties
+*.class
+*.war
+Thumbs.db
+.DS_Store
